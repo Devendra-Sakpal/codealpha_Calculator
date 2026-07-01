@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Calculator</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Calculator -->
+
+        <div class="calculator">
+
+            <div class="display">
+
+                <input type="text" id="screen" placeholder="0" readonly>
+
+            </div>
+
+            <button id="historyBtn" class="history-btn">
+               <i class="fa-solid fa-clock-rotate-left"></i>
+               History
+            </button>
+
+            <div class="buttons">
+
+                <button class="clear">AC</button>
+                <button class="delete">
+                    <i class="fa-solid fa-delete-left"></i>
+                </button>
+                <button class="operator">%</button>
+                <button class="operator">/</button>
+
+                <button>7</button>
+                <button>8</button>
+                <button>9</button>
+                <button class="operator">*</button>
+
+                <button>4</button>
+                <button>5</button>
+                <button>6</button>
+                <button class="operator">-</button>
+
+                <button>1</button>
+                <button>2</button>
+                <button>3</button>
+                <button class="operator">+</button>
+
+                <button class="zero">0</button>
+                <button>.</button>
+                <button class="equal">=</button>
+
+            </div>
+
+        </div>
+
+        <!-- History -->
+
+     <div class="history">
+
+        <div class="history-header">
+
+            <h2>
+              <i class="fa-solid fa-clock-rotate-left"></i>
+              History
+            </h2>
+
+         <div>
+
+            <button id="clearHistory">
+                <i class="fa-solid fa-trash"></i>
+            </button>
+
+            <button id="closeHistory">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+         </div>
+
+     </div>
+
+         <ul id="historyList"></ul>
+
+     </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
